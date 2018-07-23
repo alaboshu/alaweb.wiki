@@ -1,0 +1,5 @@
+transformDexWithInstantRunDependenciesApkForDebug
+
+把新项目引入到as里面，各种问题各种出啊，单单transformDexWithInstantRunDependenciesApkForDebug这个问题我就查找了半天，后来发现原来是setting里面的设置问题：
+
+Settings--->Instant Run ---->去掉第一个条目的对钩就ok啦
